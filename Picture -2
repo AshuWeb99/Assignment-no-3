@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Nested Table Assignment</title>
+</head>
+<body>
+
+    <!-- Outer Main Table -->
+    <table border="1" cellpadding="8" cellspacing="0">
+        
+        <!-- Row 1: Headers (Cyan Background) -->
+        <tr bgcolor="#00cccc">
+            <th>Device</th>
+            <th>Brand</th>
+            <th>Specifications</th>
+        </tr>
+
+        <!-- Row 2: Smartphone -->
+        <tr>
+            <td>Smartphone</td>
+            <td>Apple</td>
+            
+            <!-- Column 3: Inner Nested Table -->
+            <td>
+                <table border="1" cellpadding="5" cellspacing="0">
+                    <!-- Inner Table Header (Yellow Background) -->
+                    <tr bgcolor="#ffcc00">
+                        <th>Model</th>
+                        <th>Storage</th>
+                    </tr>
+                    <!-- Inner Table Row 1 -->
+                    <tr>
+                        <td>iPhone 12 Pro</td>
+                        <td>256GB</td>
+                    </tr>
+                    <!-- Inner Table Row 2 -->
+                    <tr>
+                        <td>iPhone SE</td>
+                        <td>128GB</td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+
+        <!-- Row 3: Laptop -->
+        <tr>
+            <td>Laptop</td>
+            <td>HP</td>
+            <td>15.6" Display</td>
+        </tr>
+
+        <!-- Row 4: Tablet -->
+        <tr>
+            <td>Tablet</td>
+            <td>Samsung</td>
+            <td>10.5" Display</td>
+        </tr>
+
+    </table>
+
+</body>
+</html>
